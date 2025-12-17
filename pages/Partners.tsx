@@ -14,7 +14,7 @@ const Partners: React.FC = () => {
         <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-primary/20 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2 animate-pulse"></div>
         <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-secondary/10 blur-[100px] rounded-full translate-y-1/3 -translate-x-1/4"></div>
 
-        <div className="container mx-auto px-4 relative z-10 text-center">
+        <div className="container mx-auto px-4 relative z-10 text-center max-w-[1100px]">
             <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-sm font-semibold text-secondary backdrop-blur-sm shadow-lg mb-6 animate-fade-in-up">
                 <i className="fas fa-handshake"></i> Become a Partner
             </span>
@@ -29,7 +29,7 @@ const Partners: React.FC = () => {
       
       {/* SECTION 2: BENEFITS & FORM */}
       <section className="py-24 bg-gray-50 relative">
-        <div className="container mx-auto px-4 flex flex-col lg:flex-row items-start gap-16">
+        <div className="container mx-auto px-4 flex flex-col lg:flex-row items-start gap-16 max-w-[1100px]">
             {/* Left Content */}
             <div className="lg:w-1/2">
                 <SectionHeading 

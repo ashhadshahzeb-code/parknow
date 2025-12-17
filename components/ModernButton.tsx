@@ -7,7 +7,8 @@ const ModernButton: React.FC<{
   className?: string; 
   type?: "button" | "submit" | "reset";
   to?: string;
-}> = ({ children, onClick, className = "", type = "button", to }) => {
+  gap?: string;
+}> = ({ children, onClick, className = "", type = "button", to, gap = "gap-3" }) => {
   const content = (
     <>
       {/* Background Gradients */}
@@ -21,7 +22,7 @@ const ModernButton: React.FC<{
       </div>
 
       {/* Button Content */}
-      <span className="relative z-10 flex items-center justify-center gap-3 tracking-wide">
+      <span className={`relative z-10 flex items-center justify-center ${gap} tracking-wide`}>
         {children}
       </span>
     </>

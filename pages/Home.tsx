@@ -36,7 +36,7 @@ const Home: React.FC = () => {
         <div className="absolute top-0 right-0 w-[500px] md:w-[800px] h-[500px] md:h-[800px] bg-primary/20 blur-[80px] md:blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2 animate-pulse"></div>
         <div className="absolute bottom-0 left-0 w-[400px] md:w-[600px] h-[400px] md:h-[600px] bg-secondary/10 blur-[60px] md:blur-[100px] rounded-full translate-y-1/3 -translate-x-1/4"></div>
         
-        <div className="container mx-auto px-4 relative z-10 max-w-[1300px]">
+        <div className="container mx-auto px-4 relative z-10 max-w-[1100px]">
           <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
             <div className="lg:w-1/2 space-y-6 lg:space-y-8 text-center lg:text-left">
               <div className="flex justify-center lg:justify-start">
@@ -63,8 +63,8 @@ const Home: React.FC = () => {
                  </p>
               </div>
 
-              <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center lg:justify-start">
-                <ModernButton className="!text-sm sm:!text-base">
+              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                <ModernButton className="!text-xs !py-1 !leading-none" gap="gap-0">
                     <i className="fas fa-download"></i> Download Free App
                 </ModernButton>
                 
@@ -97,7 +97,7 @@ const Home: React.FC = () => {
 
       {/* SECTION 2: PROBLEM STATEMENT */}
       <section className="py-12 md:py-20 lg:py-24 bg-white relative">
-        <div className="container mx-auto px-4 max-w-[1300px]">
+        <div className="container mx-auto px-4 max-w-[1100px]">
           <SectionHeading 
              badge="The Problem"
              title="Karachi's Parking Crisis"
@@ -162,7 +162,7 @@ const Home: React.FC = () => {
 
       {/* SECTION 3: SOLUTION */}
       <section className="py-12 md:py-24 bg-primary-lighter overflow-hidden">
-        <div className="container mx-auto px-4 max-w-[1300px]">
+        <div className="container mx-auto px-4 max-w-[1100px]">
             <div className="flex flex-col md:flex-row items-center gap-12 md:gap-20">
                 <div className="md:w-1/2 relative">
                     <div className="absolute -inset-10 bg-gradient-to-r from-secondary/30 to-primary/30 blur-3xl rounded-full opacity-60"></div>
@@ -207,7 +207,7 @@ const Home: React.FC = () => {
 
       {/* SECTION 4: HOW IT WORKS */}
       <section className="py-12 md:py-24 bg-white">
-        <div className="container mx-auto px-4 max-w-[1300px]">
+        <div className="container mx-auto px-4 max-w-[1100px]">
             <SectionHeading 
                 badge="Simple Process"
                 title="Book in 3 Easy Steps"
@@ -276,7 +276,7 @@ const Home: React.FC = () => {
             <div className="absolute top-1/2 left-1/2 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
         </div>
 
-        <div className="container mx-auto px-4 relative z-10 max-w-[1300px]">
+        <div className="container mx-auto px-4 relative z-10 max-w-[1100px]">
             <SectionHeading 
                 badge="Premium Features"
                 title="Why Karachi Chooses ParkNow"
@@ -310,7 +310,7 @@ const Home: React.FC = () => {
 
       {/* NEW SECTION: APP UI SHOWCASE (FIXED OVERLAP) */}
       <section className="py-12 md:py-24 bg-gray-50 overflow-hidden">
-        <div className="container mx-auto px-4 max-w-[1300px]">
+        <div className="container mx-auto px-4 max-w-[1100px]">
             <SectionHeading 
                 badge="App Showcase"
                 title="A Look Inside"
@@ -381,7 +381,7 @@ const Home: React.FC = () => {
 
       {/* SECTION 6: LOCATIONS */}
       <section className="py-12 md:py-24 bg-white">
-          <div className="container mx-auto px-4 max-w-[1300px]">
+          <div className="container mx-auto px-4 max-w-[1100px]">
             <SectionHeading 
                 badge="Coverage"
                 title="100+ Premium Locations"
@@ -423,7 +423,7 @@ const Home: React.FC = () => {
 
       {/* SECTION 7: PARTNERS */}
       <section className="py-12 md:py-24 bg-gradient-to-br from-primary-lighter via-white to-white relative overflow-hidden">
-        <div className="container mx-auto px-4 relative z-10 max-w-[1300px]">
+        <div className="container mx-auto px-4 relative z-10 max-w-[1100px]">
             <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
                 <div className="lg:w-1/2">
                     <SectionHeading 
@@ -485,7 +485,7 @@ const Home: React.FC = () => {
       {/* SECTION 8: TESTIMONIALS (REDESIGNED) */}
       <section className="py-12 md:py-24 bg-white relative">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-gray-50 pointer-events-none"></div>
-        <div className="container mx-auto px-4 relative z-10 max-w-[1300px]">
+        <div className="container mx-auto px-4 relative z-10 max-w-[1100px]">
             <SectionHeading 
                 badge="Testimonials"
                 title="Drivers Love ParkNow"
@@ -544,7 +544,7 @@ const Home: React.FC = () => {
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/30 blur-[150px] rounded-full"></div>
         <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-secondary/20 blur-[150px] rounded-full"></div>
         
-        <div className="container mx-auto px-4 relative z-10 max-w-[1300px]">
+        <div className="container mx-auto px-4 relative z-10 max-w-[1100px]">
             <SectionHeading 
                 title="Get the App Today"
                 subtitle="It's 100% Free! Join 10,000+ smart drivers."
@@ -577,7 +577,7 @@ const Home: React.FC = () => {
 
       {/* SECTION 10: FAQ */}
       <section className="py-12 md:py-24 bg-white">
-        <div className="container mx-auto px-4 max-w-4xl">
+        <div className="container mx-auto px-4 max-w-[1100px]">
             <SectionHeading 
                 badge="Support"
                 title="Frequently Asked Questions"
@@ -610,7 +610,7 @@ const Home: React.FC = () => {
       {/* SECTION 11: FINAL CTA */}
       <section className="py-16 md:py-28 bg-gradient-to-r from-secondary to-orange-500 text-center relative overflow-hidden">
         <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-20"></div>
-        <div className="container mx-auto px-4 relative z-10 max-w-[1300px]">
+        <div className="container mx-auto px-4 relative z-10 max-w-[1100px]">
             <h2 className="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-white mb-6 md:mb-8 drop-shadow-md leading-tight">
                 Ready to Never Worry <br/> About Parking Again?
             </h2>

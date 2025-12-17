@@ -10,7 +10,7 @@ const Legal: React.FC = () => {
   return (
     <>
       <SEO title={title} />
-      <section className="py-20 container mx-auto px-4 max-w-4xl">
+      <section className="py-20 container mx-auto px-4 max-w-[1100px]">
         <h1 className="font-heading font-bold text-3xl mb-8">{title}</h1>
         <div className="prose prose-lg text-gray-600">
             <p className="mb-4">Last Updated: October 2025</p>
